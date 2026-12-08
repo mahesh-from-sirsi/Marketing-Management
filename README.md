@@ -15,6 +15,13 @@ A responsive, student-facing learning portal based on the five-module syllabus p
 - [Five fictional case studies](cases.html)
 - [12 starter MCQs with answer feedback](quizzes.html)
 
+## Exam & Internal Assessment Preparation
+
+- [Module 1 — 61 questions and model answers](exam/module-1.html)
+- [Module 2 — 83 questions and model answers](exam/module-2.html)
+
+These exam resources distinguish supplied PYQs from practice questions and support question search, mark filters and expandable answers.
+
 ## Editorial status
 
 Module 1 contains continuous teaching notes across its syllabus topics, with examples, comparison tables and revision questions. Modules 2–5 **do not yet contain full explanatory notes**; they currently provide the prescribed syllabus and a topic-wise checklist. The assignment bank and MCQ practice are starter resources and are not represented as verified VTU previous-year questions.
